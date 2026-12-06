@@ -1,0 +1,43 @@
+# One command: docker compose up --build
+# Then seed demo users once:  docker compose exec backend node src/seed.js
+services:
+  mongo:
+    image: mongo:7
+    volumes: [mongo-data:/data/db]
+
+  redis:
+    image: redis:7-alpine
+
+  chroma:
+    image: chromadb/chroma:0.6.3
+    environment: [IS_PERSISTENT=TRUE, ANONYMIZED_TELEMETRY=FALSE]
+    volumes: [chroma-data:/chroma/chroma]
+
+  backend:
+    build: ./backend
+    env_file: [.env]
+    environment: &shared
+      MONGO_URI: mongodb://mongo:27017/roadspec
+      REDIS_URL: redis://redis:6379
+      CHROMA_URL: http://chroma:8000
+      UPLOAD_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on: [mongo, redis, chroma]
+
+  worker:
+    build: ./backend
+    command: node src/worker.js
+    env_file: [.env]
+    environment: *shared
+    volumes: [uploads:/data/uploads]
+    depends_on: [mongo, redis, chroma]
+
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [backend]
+
+volumes:
+  mongo-data:
+  chroma-data:
+  uploads:

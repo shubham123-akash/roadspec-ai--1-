@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:focus-visible { outline: 2px solid #1D5FA8; outline-offset: 2px; }
+
+/* citation chip: styled like a chainage marker plate */
+.cite {
+  display: inline-flex; align-items: center; gap: .35rem;
+  background: #F2C230; color: #20242A; font-weight: 600; font-size: .78rem;
+  padding: .05rem .5rem; border-radius: 3px; border: 1px solid #20242A;
+  cursor: pointer; vertical-align: baseline; margin: 0 .1rem;
+}
+.cite:hover { background: #ffd95a; }
+.cite.old { background: #E4E6E8; text-decoration: line-through; }
+
+.prose-answer table { border-collapse: collapse; margin: .5rem 0; font-size: .92rem; }
+.prose-answer th, .prose-answer td { border: 1px solid #c9cdd1; padding: .3rem .6rem; text-align: left; }
+.prose-answer th { background: #E4E6E8; }
+.prose-answer p { margin: .4rem 0; }
+.prose-answer ul { list-style: disc; padding-left: 1.2rem; }
+
+/* PDF viewer */
+.pdf-page { position: relative; margin: 0 auto; box-shadow: 0 1px 8px rgba(0,0,0,.25); background: white; }
+.textLayer { position: absolute; inset: 0; overflow: hidden; line-height: 1; opacity: 1; }
+.textLayer span, .textLayer br { color: transparent; position: absolute; white-space: pre; cursor: text; transform-origin: 0% 0%; }
+.textLayer span.hl { background: rgba(242, 194, 48, .55); border-radius: 2px; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

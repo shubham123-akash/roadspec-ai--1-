@@ -1,0 +1,227 @@
+[
+  {
+    "id": "factual-1",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-2",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-3",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-4",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-5",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-6",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-7",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-8",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-9",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "factual-10",
+    "category": "factual",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "amendment-1",
+    "category": "amendment",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "amendment-2",
+    "category": "amendment",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "amendment-3",
+    "category": "amendment",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "amendment-4",
+    "category": "amendment",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "table-1",
+    "category": "table",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "table-2",
+    "category": "table",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "table-3",
+    "category": "table",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "scanned-1",
+    "category": "scanned",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "scanned-2",
+    "category": "scanned",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "scanned-3",
+    "category": "scanned",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": "TODO document name",
+    "expectedPage": 0,
+    "expectNotFound": false
+  },
+  {
+    "id": "unanswerable-1",
+    "category": "unanswerable",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": null,
+    "expectedPage": null,
+    "expectNotFound": true
+  },
+  {
+    "id": "unanswerable-2",
+    "category": "unanswerable",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": null,
+    "expectedPage": null,
+    "expectNotFound": true
+  },
+  {
+    "id": "unanswerable-3",
+    "category": "unanswerable",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": null,
+    "expectedPage": null,
+    "expectNotFound": true
+  },
+  {
+    "id": "restricted-1",
+    "category": "restricted",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": null,
+    "expectedPage": null,
+    "expectNotFound": true
+  },
+  {
+    "id": "restricted-2",
+    "category": "restricted",
+    "asUser": "engineer.a@roadspec.test",
+    "question": "TODO",
+    "expectedDoc": null,
+    "expectedPage": null,
+    "expectNotFound": true
+  }
+]
